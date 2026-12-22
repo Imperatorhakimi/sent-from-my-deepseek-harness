@@ -1,2 +1,2 @@
-# -deepseek-harness
-吴崇试版数学物理方法部分习题答案
+发自我的deepseek-harness
+这是课程实际要求的章节内容在原教材中对应的部分习题解答，共计消耗token约16元
